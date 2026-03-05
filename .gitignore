@@ -1,0 +1,17 @@
+# C++ / CMake Derleme Çıktıları
+build/
+cuda_renderer
+
+# Python Sanal Ortam (Virtual Environment) Klasörleri
+bin/
+include/
+lib/
+lib64/
+pyvenv.cfg
+
+# IDE Yapılandırmaları
+.vscode/
+
+# (Opsiyonel) Eğer her denemede değişen çıktıları repoda tutmak istemiyorsan:
+# final_gpu_render.jpeg
+# render_plan.json
